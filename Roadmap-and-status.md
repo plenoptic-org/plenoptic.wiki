@@ -1,6 +1,8 @@
-Roadmap / current status:
+As of Dec 3, 2019
 
-# Branches
+# Current status:
+
+## Branches
 
  - texture: stale, will delete after `finalize_portilla_simoncelli`
 
@@ -16,9 +18,9 @@ Roadmap / current status:
 
  - geodesics: will open (Pierre)
 
-# Status
+## Status
 
-## Synthesis
+### Synthesis
 
  - eigendistortions: writing docs and examples
 
@@ -30,7 +32,7 @@ Roadmap / current status:
 
  - geodesics: basics work, make compliant with others' API; clean up tutorial
 
-## Models
+### Models
 
  - L/LNL: initialize with non-random filters
 
@@ -46,10 +48,19 @@ Roadmap / current status:
 
  - Nikhil's V2 model
 
-# Other stuff
+## Other stuff
 
  - prune/update tutorials
 
  - write documentation: setup, high-level explanation of synthesis, explanation of basic API
 
  - restructure README: move bit about docs to contributing, put key figures from synthesis methods in it.
+
+ - synthesizing in a different domain: e.g., modifying steerable pyramid coefficients and then inverting it back to the pixel domain
+
+ - clean up / complete docstrings
+
+ - relative eigendistortions: computing eigendistortions to differentiate two models (instead of single model and MSE)
+
+# Roadmap
+
