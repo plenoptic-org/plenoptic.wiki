@@ -65,8 +65,23 @@ As of Dec 3, 2019
 
  - relative eigendistortions: computing eigendistortions to differentiate two models (instead of single model and MSE)
 
- - make model / synthesis method super-classes
+ - make model / synthesis super-classes
 
 # Plan
 
- 
+ - Lyndon: 
+   - finishing up eigendistortions
+   - write tests, docstrings, and push divisive-normalization layer
+ - Kate:
+   - make Portilla-Simoncelli work: make sure python and matlab outputs match, add tests so they stay that way, write tutorial that includes synthesis, add more documentation, internalize 
+ - Billy:
+   - open `ventral_stream` PR
+   - (after Kate makes PS work) get coarse-to-fine working for PS
+   - write documentation for more abstract methods
+   - write model / synthesis super-classes, then work with Lyndon on eigendistortions and Pierre on geodesics
+   - start on MAD
+ - Pierre:
+   - open geodesic branch
+   - make L/LNL initialize with non-random filters
+   - reorganize tools folder
+ - Nikhil:
