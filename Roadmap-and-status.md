@@ -30,7 +30,10 @@ As of Dec 3, 2019
 
  - MAD: to-do
 
- - geodesics: basics work, make compliant with others' API; clean up tutorial
+ - geodesics: basics work
+   - make compliant with others' API
+   - clean up tutorial
+   - abstract out display code, move into new folder
 
 ### Models
 
@@ -62,5 +65,8 @@ As of Dec 3, 2019
 
  - relative eigendistortions: computing eigendistortions to differentiate two models (instead of single model and MSE)
 
-# Roadmap
+ - make model / synthesis method super-classes
 
+# Plan
+
+ 
