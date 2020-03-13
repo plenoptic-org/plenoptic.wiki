@@ -25,3 +25,55 @@ Currently, the repo is private. The lab's standard way of doing things is to mak
 5. Some of the features that will be added to plentopic will start as research code, and so the developer (i.e., a student or postdoc in the lab) may not want it to be public right away. There's no way to selectively make branches private, but you could fork the repo, make your fork private, and then open a pull request when you're ready to merge it back into the main repo. You would lose access to the various nice automated helpers (`readthedocs` to automatically build and update the documentation, `TravisCI` to automatically run all the tests) and thus would be responsible for running the tests and building the documentation yourself to make sure everything looks okay before opening the pull request. Depending on your settings, it may also make collaboration more difficult. But you will have a private repo that maintains its connections to the master version. Does this address any of your concerns from question 5?
 
 Please add more questions!
+
+# Post-discussion notes
+
+We discussed the above on March 13, 2020 and came to the following conclusions:
+
+1. Minimum viable product?
+   - the stuff that's been published so far: geodesics, mad
+     competition, metamer, and eigendistortion. plus some simple models
+   - but what models? focus on stuff that's published
+   - there's models in there right now, so clean them up, and make sure
+     to show how torchvision / deep net models can work with this
+     framework
+   - models focused on explaining physiological variance more
+     ambitious, reimplementing older stuff from lab should be done but
+     could make good rotation project -- should probably be a separate repo, focusing on models
+   - V1 model: do we need anything beyond the steerable pyramid and my
+     VentralStream model? could just take steerable pyramid, maybe add
+     rectifier, and pooling.
+   - make sure non-down-sampled version of the spectral steerable
+     pyramid works
+   - Portilla-Simoncelli texture statistics
+   - see [Roadmap](https://github.com/LabForComputationalVision/plenoptic/projects/1) for what we have to do on this
+2. For publicizing:
+   - might be useful to try and get a whole workshop or hackathon so
+     people can get their hands on it
+   - e.g., Cosyne workshop that focuses on synthesis, with one of us
+     running it. then could focus on it
+   - for getting into conferences, probably easier to get in with a
+     novel project that uses it, rather than the package itself
+   - maybe aim for one or two VSSes from
+     now, could try and have a satellite event tutorial for this
+   - talk with Noah Benson about how he's tried to get people to use his
+     neuropythy / HCP retinotopy / Standard Cortical Observer model
+   - could do like what John Cunningham did this year and have Eero
+     give some sort of talk to convince people to use it
+   - JOSS sounds good for publication and doi
+3. Everyone agreed with the stuff discussed in section 1 above, all the published things, being public. But how do we handle projects moving forward? There are three options for people's ongoing research, and they can choose:
+   - if you're fine with your work being public, you can just make it
+     a branch in the repo. it won't be included in the package on
+     pypi until pulled into the master branch, so no worry about
+     people trying to use something in-progress (but it exists on the internet and can be found by the general public).
+   - if you don't want your work to be public until it's ready, but
+     it's within the scope of plenoptic (and you'd like to include
+     it), you can make a private fork of the project. you'll lose the
+     various automations, and so need to check the tests and
+     documentation builds yourself, but you'll be able to open a PR
+     and merge back without a problem
+   - if your work it outside the scope of plenoptic, you can make a
+     separate repo (private or public, up to you), which uses
+     plenoptic as a dependency. this is easiest if you're only using
+     stuff currently included in the package on pip, but can still
+     work if you're using one of the development branches as well.
