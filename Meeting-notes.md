@@ -17,3 +17,13 @@
 - we should figure out and make explicit what we do with multiple channels (i.e., we treat each separately because we care about grayscale)
 - during sprint: look into CoLab / BinderHub for running tutorials in browser. CoLab has cool features, but Lyndon and Billy are a bit leery of relying on Google
 - Billy wants to show code can re-generate existing MAD competition examples, so should reach out to Zhou Wang about this
+
+# July 17, 2020
+
+- Billy should send Zhou Wang an email to see if he's comfortable sharing the MAD Competition results he sent
+- Working through Nikhil's new notebook, the tutorial for steerable pyramid highlighting the differences between `plenoptic` and `pyrtools` implementations
+  - spent a lot of time discussing relationship between downsampled and not-downsampled version, how to build tests for the new not-downsampled version. decided that the energy should be the same between them (relatively easy to check) and that if you sub-sample the not-downsampled version, the pyramid coefficients should be identical to the downsampled version in the pixel domain (no filtering required).
+- discovered our python 3.7 build on Travis CI is broken, looks like it's a [matplotlib issue](https://github.com/matplotlib/matplotlib/issues/17951) that they're aware of and working on (and there's a work-around there)
+- should probably move the models Pierre added to the `tools_organizations` branch to a new branch (and delete them from that branch) because they might need a bit more work
+
+Once we add those tests, fix Travis build, and move Pierre's stuff, then we can merge that branch -- should be ready in next week. Lyndon and Billy's branches aiming to also merge in the next two weeks, before the sprint.
