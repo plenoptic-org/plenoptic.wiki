@@ -25,5 +25,6 @@
   - spent a lot of time discussing relationship between downsampled and not-downsampled version, how to build tests for the new not-downsampled version. decided that the energy should be the same between them (relatively easy to check) and that if you sub-sample the not-downsampled version, the pyramid coefficients should be identical to the downsampled version in the pixel domain (no filtering required).
 - discovered our python 3.7 build on Travis CI is broken, looks like it's a [matplotlib issue](https://github.com/matplotlib/matplotlib/issues/17951) that they're aware of and working on (and there's a work-around there)
 - should probably move the models Pierre added to the `tools_organizations` branch to a new branch (and delete them from that branch) because they might need a bit more work
+- pyramids are hard. we should add a link to [David's handout](https://www.cns.nyu.edu/~david/handouts/steerable.pdf) somewhere in our documentation.
 
 Once we add those tests, fix Travis build, and move Pierre's stuff, then we can merge that branch -- should be ready in next week. Lyndon and Billy's branches aiming to also merge in the next two weeks, before the sprint.
