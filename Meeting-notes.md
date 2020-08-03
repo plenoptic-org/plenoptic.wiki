@@ -28,3 +28,22 @@
 - pyramids are hard. we should add a link to [David's handout](https://www.cns.nyu.edu/~david/handouts/steerable.pdf) somewhere in our documentation.
 
 Once we add those tests, fix Travis build, and move Pierre's stuff, then we can merge that branch -- should be ready in next week. Lyndon and Billy's branches aiming to also merge in the next two weeks, before the sprint.
+
+# August 3, 2020
+
+Starting the sprint! Will go from now until Tuesday, August 8.
+
+- Will meet every day in the morning and evening for a quick stand up: 
+  - morning: everyone has ~5 minutes (hard cut-off at 6) to describe what they're working on in the coming day.
+  - evening: everyone has ~5 minutes (hard cut-off at 6) describe what they worked on, what they accomplished, what they're stuck on, and set up potential meetings for help.
+- Evening meeting is at 5:30pm EST, so will head to tea time afterwards.
+- First, everyone wants to finish the stuff they were hoping on working on before the sprint started.
+- Then, we'll work on documentation, tutorials, and examples.
+  1. we want an intro page that basically answers "why should you use this?", so has some flashy examples for each method (pointing to literature), as well as examples of adversarial examples to motivate why it's important.
+  2. "notebook 0": works through synthesis methods with a linear model `y=Ax`, focus on building intuition.
+  3. Overview tutorials for the models: steerable pyramid, texture statistics, pooling windows (and ventral stream?)
+  4. More detailed tutorial for each synthesis method (focus on use, point to papers for going into the math, defer to documentation for lots of details on attributes and arguments)
+  5. Building new model, what do you need to ensure that it works well with our methods.
+  6. Building new synthesis method? lowest priority, because this will probably be done by someone in the lab. would still be good to have in order to make sure that `Synthesis` superclass is well-documented 
+- 1 and 2 are probably the pages that will have the most input from Eero.
+- would also be nice to have something like a review paper summarizing the whole synthesis approach.
