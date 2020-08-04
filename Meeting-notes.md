@@ -84,3 +84,10 @@ Starting the sprint! Will go from now until Tuesday, August 8.
  - should normalize in 2d rather than 1d
  - remove automatic ability for `val_range`, add more info in docs
  - change the external MAD plots to say best/worst for both SSIM and MSE and have them in same order
+
+### Evening
+
+ - Travis CI stuff fixed on master, everyone should pull in.
+ - Nikhil figured out the complex pyramid issues, just needs to double-check reconstruction and then we can merge tomorrow.
+ - Lyndon needs to finish up some tutorials and then is also ready to merge.
+ - Billy will not get the recreation of original MAD Competition results on abstractions branch, instead finish up tests and merge tomorrow, then start new branch of that recreation.
