@@ -29,7 +29,9 @@
 
 Once we add those tests, fix Travis build, and move Pierre's stuff, then we can merge that branch -- should be ready in next week. Lyndon and Billy's branches aiming to also merge in the next two weeks, before the sprint.
 
-# August 3, 2020
+# August Sprint
+
+## August 3, 2020
 
 Starting the sprint! Will go from now until Tuesday, August 8.
 
@@ -47,3 +49,27 @@ Starting the sprint! Will go from now until Tuesday, August 8.
   6. Building new synthesis method? lowest priority, because this will probably be done by someone in the lab. would still be good to have in order to make sure that `Synthesis` superclass is well-documented 
 - 1 and 2 are probably the pages that will have the most input from Eero.
 - would also be nice to have something like a review paper summarizing the whole synthesis approach.
+
+## August 4, 2020
+
+- stand ups:
+  - Billy:
+    - worked on SSIM, documented plenoptic version and got it matching matlab versions, both standard and weighted (as in MAD paper)
+    - meeting later this afternoon with Pierre to discuss SSIM more (don't understand all arguments, how to handle batch/channel)
+    - will add tests to match matlab
+    - using matlab weighted SSIM, generated images that look like those in the MAD paper, will check if plenoptic can generate similar and, if not, check the derivatives
+  - Kate: NMA tech support caused issues with terminal, so will have to do clean install and re-set up
+    - once that's done, will go back to Portilla-Simoncelli texture stats, making sure it can operate on 4d tensors, then run on many images, and write tests
+      - for tests, won't be able to compare directly to MATLAB because of known differences. will get the whys and hows documented there, add tests comparing with known plenoptic output
+  - Lyndon: 
+    - working on Jupyter notebook tutorial for eigendistrotions, using FrontEnd model and VGG16 to recreate results from Alex's paper
+    - cleaning up documentation and inconsistencies, improving user experience for eigendistortions
+  - Pierre:
+    - working on animating subplots for steerable pyramid
+    - wants to get geodesics working and simplify them
+  - Nikhil:
+    - examining pyramid, got real pyramid passing the energy-matching test
+    - but discovered that complex is not -- how can both be tight frame?
+- Travis CI
+  - we had run into an issue where tests exceeded max time allowed, so will need to [fix](https://docs.travis-ci.com/user/speeding-up-the-build), probably using build matrices
+  - Billy will add bugfix for new torch version to master, so others can pull in
