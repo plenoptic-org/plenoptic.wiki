@@ -52,6 +52,8 @@ Starting the sprint! Will go from now until Tuesday, August 8.
 
 ## August 4, 2020
 
+### Morning
+
 - stand ups:
   - Billy:
     - worked on SSIM, documented plenoptic version and got it matching matlab versions, both standard and weighted (as in MAD paper)
@@ -73,3 +75,12 @@ Starting the sprint! Will go from now until Tuesday, August 8.
 - Travis CI
   - we had run into an issue where tests exceeded max time allowed, so will need to [fix](https://docs.travis-ci.com/user/speeding-up-the-build), probably using build matrices
   - Billy will add bugfix for new torch version to master, so others can pull in
+
+### SSIM
+
+ - batch: handle reasonably so that if both images have same number of batches, they get compared 1-to-1, otherwise can be many-to-1.
+ - remove `size_average` argument (always return mssim with batch and channel), and get weighted version to have same shape
+ - remove `window_size` and `window` arguments (can add later if people need)
+ - should normalize in 2d rather than 1d
+ - remove automatic ability for `val_range`, add more info in docs
+ - change the external MAD plots to say best/worst for both SSIM and MSE and have them in same order
