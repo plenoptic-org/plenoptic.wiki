@@ -91,3 +91,29 @@ Starting the sprint! Will go from now until Tuesday, August 8.
  - Nikhil figured out the complex pyramid issues, just needs to double-check reconstruction and then we can merge tomorrow.
  - Lyndon needs to finish up some tutorials and then is also ready to merge.
  - Billy will not get the recreation of original MAD Competition results on abstractions branch, instead finish up tests and merge tomorrow, then start new branch of that recreation.
+
+## August 5, 2020
+
+### Morning
+
+- Billy:
+  - needs to move coarse-to-fine together option over into abstractions branch if not there already
+  - get msssim function working again, then add ssim/msssim tests
+  - and merge!
+  - (we'll probably not manage to do a full review)
+- Kate:
+  - for Portilla-Simoncelli texture stats, several stuff need doing:
+    - working with batch and channel (currently, only 1x1xHxW)
+    - make human-readable
+    - tests that prove it's close enough to MATLAB, baseline for future-proofing
+    - working with coarse-to-fine
+    - re-run on database of images to get norm factor
+  - how to prioritize? tests and human-readable first, then rest is more software-engineering-y and easier to bring others in
+- Nikhil:
+  - fixed pyramid should return tensor by default
+  - write method to convert between tensor and dictionary
+  - `pyr_coeffs` attribute should always be dictionray
+- Lyndon: working on Jupyter Notebook tutorial
+- Pierre: animations
+
+hopefully by end of day, be read to merge branches from Nikhil, Lyndon, and Billy
