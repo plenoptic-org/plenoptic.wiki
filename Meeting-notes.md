@@ -133,3 +133,12 @@ hopefully by end of day, be read to merge branches from Nikhil, Lyndon, and Bill
   - will be ready as soon as the comparison with MATLAB test is done, but how do we review? it's massive
   - docstrings are overhwhelming so: remove attribute documentation if they're the same as arguments, think about hiding attributes, remove TODOs, conceptual part of it belongs elsewhere
   - Kate will edit later today
+
+### Evening
+
+- Nikhil: two new pyramid reconstruction errors, also exist in the pyrtools versions. they show up in odd-sized images and in pyramids with zero order. going to open an issue and document, then move on.
+- Pierre: working on geodesics. would be nice to have an existing result to reproduce, not sure if we do.
+- Lyndon: still working on tutorials, got sidetracked by weird error in testing. eigendistortion tests have all passed.
+- Billy: tests done, still need to make changes to docs.
+
+We'll have a meeting tomorrow morning (after stand-ups) to go over abstractions and how to use them.
