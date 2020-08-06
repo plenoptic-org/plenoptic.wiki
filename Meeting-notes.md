@@ -117,3 +117,19 @@ Starting the sprint! Will go from now until Tuesday, August 8.
 - Pierre: animations
 
 hopefully by end of day, be read to merge branches from Nikhil, Lyndon, and Billy
+
+## August 6, 2020
+
+### Morning
+
+- Pierre: animation is working, now needs to fix edge cases and then work on geodesics
+- Lyndon: tests breaking on Travis but not locally, once that's done should be ready to merge
+- Kate: 
+  - making sure Portilla-Simoncelli can be built on a pyramid (in addition to an image) for tests because small differences between matlab and python get amplified and lead to larger mis-matches
+  - we think numpy and matlab are the same, and that the observed difference comes from small differences between numpy and torch's fft; they're within floating poitn error per element, but summed can get to like 10^-4
+  - documenting why it's different with matlab
+- Nikhil: making progress, but the reconstruction tests have broken
+- Billy:
+  - will be ready as soon as the comparison with MATLAB test is done, but how do we review? it's massive
+  - docstrings are overhwhelming so: remove attribute documentation if they're the same as arguments, think about hiding attributes, remove TODOs, conceptual part of it belongs elsewhere
+  - Kate will edit later today
