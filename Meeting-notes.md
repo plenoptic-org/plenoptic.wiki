@@ -142,3 +142,29 @@ hopefully by end of day, be read to merge branches from Nikhil, Lyndon, and Bill
 - Billy: tests done, still need to make changes to docs.
 
 We'll have a meeting tomorrow morning (after stand-ups) to go over abstractions and how to use them.
+
+## August 7, 2020
+
+### Morning
+
+- Lyndon: having trouble with FrontEnd distortions always showing up along edge. will create issue but won't wait to fix for merge, which we can do once tests pass
+- Kate: still working through comparison to MATLAB, tracking down what comes from precision errors propagating and if any errors are additional
+  - we could try using float64 to get more precision (MATLAB uses that precision by default), but that requires going back through plenoptic and prytools code to get everything initialized in float64 (initializing as float32 and converting to it afterwards does not help). pytorch has a `set_default_dtype` function, which would hopefully do this, but numpy does not
+  - will look into texture branch and whether we can delete
+- Nikhil: just one more test to pass, almost ready
+- Pierre: geodesics code is coming together for simple example. 
+  - wants to move some stuff out of class, potentially into superclass? discuss about abstrations
+  - wants to get spectral model working
+- Billy: tests are done, still needs to finish docstrings changes
+
+### Abstractions
+
+Billy, Pierre, and Lyndon discussing the `Synthesis` superclass and how to use it for geodesics and eigendistortions
+
+- it feels like spatial masks, clamping, and an objective that penalizes range all should be considered "constraints" and grouped together in some way, but not sure the best way to do that.
+- would be nice to organize arguments in some way, because there are a lot, but how?
+- Billy will:
+  - write up what attributes an inheriting class should have to make use of Synthesis's methods
+  - rename: image -> signal, target -> base, matched -> synthesized; so names make more sense for all methods
+  - change `update_plot` so it works for line plot as well. if there's only one line, will update that. if more than one, must specify the label (or pass an array that has the right number of observations
+- then Pierre and Lyndon will start trying to adapt to their existing methods and reach out if/when any issues come up.
