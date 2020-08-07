@@ -168,3 +168,17 @@ Billy, Pierre, and Lyndon discussing the `Synthesis` superclass and how to use i
   - rename: image -> signal, target -> base, matched -> synthesized; so names make more sense for all methods
   - change `update_plot` so it works for line plot as well. if there's only one line, will update that. if more than one, must specify the label (or pass an array that has the right number of observations
 - then Pierre and Lyndon will start trying to adapt to their existing methods and reach out if/when any issues come up.
+
+### Evening
+
+- Lyndon: 
+  - table frequency of implementation of FrontEnd for now
+  - even with larger images, distortions for FrontEnd are still on edge (will open issue)
+  - tutorial is almost done (will not include FrontEnd for now)
+  - "it's like Zeno's Paradox"
+- Nikhil: wants to avoid having to convert tensor to dict if input tensor and current pyr_coeffs don't have same number of scales/bands, should be fine.
+- Pierre: fixed then broke geodesics, trying to simplify code
+- Kate: stupid bug in generation of pyramids (in MATLAB), needs to see if that fixes most issues
+- Billy: tests done, still working on docs
+
+Our goal is now to merge the three open PRs by the end of the sprint
