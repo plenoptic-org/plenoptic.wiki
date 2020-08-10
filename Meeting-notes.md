@@ -192,3 +192,11 @@ Our goal is now to merge the three open PRs by the end of the sprint
 - Pierre: tracking down some geodesics bugs
 - Nikhil: check tests and update docs, but almost there
 - Billy: finish docs
+
+### Evening
+
+- Kate: long-standing bug was due to `==` instead of `=`, once that was fixed then everything seems to be passing when using `float64` (though checkerboard error is higher than the rest. will get tests finalized, baseline version saved out, and then work on making it more human-readable in the several days after the sprint
+- Nikhil: not enough time today, still cleaning up and working on tutorial, but hopes to get final push done tonight
+- Lyndon: added docstrings to stuff on `tools_organization` branch, then helped Pierre on geodesics
+- Pierre: solving issues on geodesics, but it's still not super well-behaved
+- Billy: still working on docs
