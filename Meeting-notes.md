@@ -182,3 +182,13 @@ Billy, Pierre, and Lyndon discussing the `Synthesis` superclass and how to use i
 - Billy: tests done, still working on docs
 
 Our goal is now to merge the three open PRs by the end of the sprint
+
+## August 10, 2020
+
+### Morning
+
+- Kate: tracking down Portilla-Simoncelli errors, setting up stuff to check systematically because they're not always consistent
+- Lyndon: PR ready to merge, so everyone should look through on their own today and we'll merge at the end of the day. he'll look at adding documentation in the tools branch
+- Pierre: tracking down some geodesics bugs
+- Nikhil: check tests and update docs, but almost there
+- Billy: finish docs
