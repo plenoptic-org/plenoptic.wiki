@@ -203,9 +203,10 @@ Our goal is now to merge the three open PRs by the end of the sprint
 
 ## August 11, 2020
 
+Final day
+
 ### Morning
 
-Final day
 - Billy:
   - needs feedback on PR
   - will look at whether docs build and some plotting stuff if time
@@ -213,3 +214,28 @@ Final day
 - Kate: building tests, then trying to make things human readable. will want eyes later on the code to help with that
 - Nikhil: just about to push, found bug in complex case but then will be done
 - Pierre: geodesics, many small items on to do list. struggling to find good settings for a few different models.
+
+### Evening
+
+- Billy: responded to Lyndon's suggestions, got docs working, started working on `update_plot` for lines
+- Kate: writing tests, found and fixed a bug. 
+  - by end of week, will push tests into branch (and rename to `replicate_portilla_simoncelli`) and remove the stuff to remove
+- Pierre: added progress bar, trying VGG16, still having trouble getting geodesics well-behaved
+- Lyndon: got started computing eigenvectors using gradient descent (for making compatible with `Synthesis`)
+- Nikhil: everything is pushed, merged from master. need eyes on PR and checking that everything works
+
+Moving forward:
+- by tomorrow's lab meeting, will merge Nikhil's branch, then Billy's. Then (later this week) Kate will remove the Portilla-Simoncelli stuff she wants to remove, then we'll make it public!
+- we'll try to have another sprint in the fall, after Lyndon's quals in October
+- more big picture goals:
+  - reproduce MATLAB MAD Competition results
+  - finalize Portilla-Simoncelli and reproduce results
+  - get geodesics working
+  - get geodesics and eigendistortions using `Synthesis` superclass
+  - more models
+  - interoperability with [BrainScore](www.brain-score.org/)
+  - Nikhil's V2 model (once it's more stable, will use pre-trained version)
+  - merge `pooling` branch (needs to be cleaned up more)
+  - vision science tutorial experiment: how would you use this for a psychophysics experiment
+  - getting other eyes on this (other folks in lab, Corey)
+  - submitting to JOSS, writing up review paper
