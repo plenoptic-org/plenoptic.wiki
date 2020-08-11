@@ -200,3 +200,16 @@ Our goal is now to merge the three open PRs by the end of the sprint
 - Lyndon: added docstrings to stuff on `tools_organization` branch, then helped Pierre on geodesics
 - Pierre: solving issues on geodesics, but it's still not super well-behaved
 - Billy: still working on docs
+
+## August 11, 2020
+
+### Morning
+
+Final day
+- Billy:
+  - needs feedback on PR
+  - will look at whether docs build and some plotting stuff if time
+- Lyndon: merged PR!
+- Kate: building tests, then trying to make things human readable. will want eyes later on the code to help with that
+- Nikhil: just about to push, found bug in complex case but then will be done
+- Pierre: geodesics, many small items on to do list. struggling to find good settings for a few different models.
