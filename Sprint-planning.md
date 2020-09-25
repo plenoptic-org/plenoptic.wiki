@@ -1,0 +1,31 @@
+We should use this page to plan out what we want to accomplish in our sprints
+
+# November 13 - 20, 2020
+
+## Pre-sprint:
+- Billy: finalize changes to `pyrtools.imshow`, `pyrtools.animshow`, `plenoptic.imshow`, `plenoptic.animshow`
+
+## Primary goals
+1. Portilla-Simoncelli texture stats:
+
+   a. Make more human-readable
+
+   b. Set up tests against MATLAB version for forward pass
+
+2. Get geodesics working.
+
+3. Port eigendistortion to `Synthesis` framework.
+
+4. Port geodesics to `Synthesis` framework.
+
+## Secondary goals
+
+1. Reproduce MAD Competition results from [MATLAB code](https://github.com/LabForComputationalVision/MAD_Competition).
+
+2. Work on documentation and tutorials.
+
+## Who's working on what
+
+These are the main things you'll be focusing on (especially when working by yourself), but obviously you can work on other things and offer help.
+
+- Billy: Primary 3/4, Secondary 1
