@@ -29,3 +29,7 @@ We should use this page to plan out what we want to accomplish in our sprints
 These are the main things you'll be focusing on (especially when working by yourself), but obviously you can work on other things and offer help.
 
 - Billy: Primary 3/4, Secondary 1
+
+## Post-sprint
+
+- Let Goki know that texture statistics are ready for use.
