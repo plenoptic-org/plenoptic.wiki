@@ -25,6 +25,8 @@ We should use this page to plan out what we want to accomplish in our sprints
 
 2. Work on documentation and tutorials.
 
+3. Get [pytest-notebook](https://github.com/LabForComputationalVision/plenoptic/issues/37) set up (or similar method to make sure we test notebooks and make sure they still run).
+
 ## Who's working on what
 
 These are the main things you'll be focusing on (especially when working by yourself), but obviously you can work on other things and offer help.
