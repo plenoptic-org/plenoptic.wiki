@@ -19,13 +19,13 @@ We should use this page to plan out what we want to accomplish in our sprints
 
 4. Port geodesics to `Synthesis` framework.
 
+5. Get [pytest-notebook](https://github.com/LabForComputationalVision/plenoptic/issues/37) set up (or similar method to make sure we test notebooks and make sure they still run).
+
 ## Secondary goals
 
 1. Reproduce MAD Competition results from [MATLAB code](https://github.com/LabForComputationalVision/MAD_Competition).
 
 2. Work on documentation and tutorials.
-
-3. Get [pytest-notebook](https://github.com/LabForComputationalVision/plenoptic/issues/37) set up (or similar method to make sure we test notebooks and make sure they still run).
 
 ## Who's working on what
 
