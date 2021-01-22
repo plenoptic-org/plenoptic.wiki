@@ -1,3 +1,40 @@
+# January 22, 2021
+
+Sprint next week:
+- 11AM start
+- 1 Hour discussion about tutorial 0 and arrangement of tutorials
+
+Nikhil:
+- complex tensor
+- Synthesis superclass abstraction
+
+Lyndon:
+- eigendist tutorials
+- display code
+
+Billy:
+- display issues
+- synth display code doesnt work w rgb
+
+Pierre:
+- work on geodesic stuff from november sprint list
+- tutorial0 (linear case)
+- merge geodesic branch
+
+Kate: 
+- plotting portilla-simoncelli stats in meaningful way
+    - quantify convergence for overall and indiv statistic loss
+    - quantify differences between matlab and python
+- starting from white noise, end up w/ structured highfreq noise in result
+    - starting with smaller Gaussian noise, result looks more reasonable
+    - using plots to better assess/evaluate what is happening, e.g. divide by scale/type
+
+
+Miscellaneous:
+- python Black?
+- docstring style 
+
+
 # June 26, 2020
 
 - for `po.imshow`, want to enforce 4d tensors because everything else requires it
