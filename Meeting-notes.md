@@ -1,3 +1,37 @@
+# January 28 2021 
+## Sprint day 1 AM
+End of day meeting at 5pm
+
+Priorities:
+- Core tutorials!
+- blitz tutorial
+- advanced
+- preliminary tutorials (loop Eero in at this point).
+
+pierre:
+- geodesic docs
+
+kate:
+- losses for P-S model
+
+billy:
+- go through lyndon's comments on PR
+
+lyndon:
+- tutorial cleaning
+
+Tutorial 0/preliminaries:
+- perhaps lives in its own separate folder for newcomers
+- introduce ideas around linear model
+- 1D signal
+- how would we properly motivate geodesics for linear model?
+- First principles, blitz 60minutes tutorial, 
+
+What should a blitz look like?
+- one nonlinear model
+- demo synthesis methods 
+
+
 # January 22, 2021
 
 Sprint next week:
