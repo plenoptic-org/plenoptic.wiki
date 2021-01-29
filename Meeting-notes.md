@@ -1,3 +1,29 @@
+# January 29 2021
+## Sprint day 2 AM
+
+Have post-sprint meeting on Monday Feb 01 10am instead of this afternoon.
+
+Lyndon:
+- almost done eigendist tutorial
+- strange artifacts for front-end model | apply disk mask?
+- internalize plotting functions
+
+Pierre:
+- merge billy's master changes
+- many tests do not pass for some reason
+- fair amount of documentation added
+
+Billy:
+- 2 simple PRs to review
+- helping kate with optimization
+
+Kate:
+- matlab coarse-to-fine is done differently than ours
+- getting to the bottom of high-freq artifacts
+
+Nikhil:
+- going thru line-by-line for pyramid
+
 # January 28 2021 
 ## Sprint day 1 AM
 End of day meeting at 5pm
