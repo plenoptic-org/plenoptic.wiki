@@ -1,5 +1,5 @@
-# Feb 1 2021
-## Sprint recap 
+# February 1 2021
+## Sprint recap @ 10AM
 
 General:
 - Next spring Feb 18-19
