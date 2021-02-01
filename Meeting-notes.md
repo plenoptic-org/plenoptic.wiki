@@ -1,3 +1,38 @@
+# Feb 1 2021
+## Sprint recap 
+
+General:
+- Next spring Feb 18-19
+
+Kate:
+- build python notebook for PS
+- finishing display code
+- profiling
+- gpu 
+- batch synthesis
+- document differences btwn matlab and python of fwd pass and optimizaiton
+- notebook with replication
+- fix broken tests & add synthesis tests confirming solution
+
+Lyndon:
+- ask Alex about sizes of images on which frontend was trained
+- ask him about masking
+- remove steps from tqdm
+- have frontend model have pretrained flag to update state
+- typehinting uniformization
+
+Billy:
+- display code. pr not ready yet
+- rgb images
+- remove seaborn requirement
+- remove pyrtools.imshow to po.imshow()
+
+Pierre:
+- ci build tests failing, but seems to be not our fault
+- tools.signal.py has some redundant functions
+
+
+
 # January 29 2021
 ## Sprint day 2 AM
 
