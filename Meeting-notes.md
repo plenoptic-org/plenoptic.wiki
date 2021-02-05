@@ -1,3 +1,31 @@
+# February 5 2021
+## Weekly meeting
+
+General:
+- NBReview app integrated
+- Redundant loss functions: mse and L2
+- Wew meeting time?
+
+Pierre:
+- Broken notebooks, but unsure why
+- remove fit.py since none of those methods are being used
+- Notebooks 01, 03, 05, 06, 08 failing
+
+Billy:
+- Looked at lyndon's PR
+- display branch
+- replace pt with po.imshow
+- should stochastic weight averaging be a req?
+- pass an optimizer as argument instead of just strings
+
+Lyndon:
+- change frontend filter size from default 31x31
+- requires_grad and pretrained flags
+- save state_dict of FrontEnd
+- not implemented exception for save and load and to
+- pass ax explicitly into plot_distorted_image?
+
+
 # February 1 2021
 ## Sprint recap @ 10AM
 
