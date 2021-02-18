@@ -1,3 +1,37 @@
+# 2021-02-18
+## February sprint: day 1
+
+Potential new general meeting times will be Tues or Thurs at 11AM.
+
+Pierre will look over Lyndon's PR this afternoon.
+
+Kate:
+- display code for portilla-simoncelli, 
+- testing on GPU
+- add tests:
+        - synthesis test given seed
+        - test of normalized output
+        - test w/ GPU
+
+Billy:
+- finish up changes to display code dealing w RGB images
+- go over ``update_plot()`` w/ Kate
+
+Pierre:
+- Merge geodesics branch
+- Do conditional geodesic in different branch
+
+Nikhil:
+- Complex steerable pyramid
+- there was a small issue w tight frame/FFT normalization
+- dict will no longer be an attribute; always output dict
+- dict2tensor method implemented, and optional
+
+Lyndon:
+- Merge eigendistortion PR once implemented
+- Work on Models, including L, LN, FrontEnd
+
+
 # February 5 2021
 ## Weekly meeting
 
