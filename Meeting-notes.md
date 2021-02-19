@@ -1,3 +1,23 @@
+# 2021-02-19
+## February sprint: day 2
+
+Kate:
+- got GPU working -- need to GPU-ify PS model
+
+Billy:
+- display finalize
+- change how/where optimize is written
+- spend time to reproduce matlab mad competition results
+
+Pierre:
+- Lyndon's PR accepted
+- Remove code from geodesic branch to merge PR today
+
+Lyndon:
+- Addressed Pierre's PR
+- PR for typehinting 
+
+
 # 2021-02-18
 ## February sprint: day 1
 
