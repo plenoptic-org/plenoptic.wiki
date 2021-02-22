@@ -1,3 +1,24 @@
+# February 22, 2021
+## February sprint recap
+
+Next sprint on March 18-19.
+TODO: synthesis and display refactoring, and examples folder.
+
+Pierre:
+- Going through Billy's extensive comments on PR  
+
+Billy:
+- Test display code, used python fixtures
+
+Kate:
+- GPU-enabled  
+- ran python Black
+
+Lyndon:
+- preliminary models work done
+
+
+
 # 2021-02-19
 ## February sprint: day 2
 
