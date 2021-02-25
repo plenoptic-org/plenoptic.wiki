@@ -1,3 +1,25 @@
+# Feb 25, 2021
+## Weekly meeting
+
+Work on Need to have/Nice to have before Joss submission.
+
+Nikhil:
+- Potential floating-point issue with SteerPyr images
+    - Removing mean results in very small pyr responses
+- Raise warning for images w small mean
+
+Billy:
+- made changes in display fixes PR
+        - largely comments/explanations
+- display test optimization 
+
+Kate:
+- plan on helping w synthesis and display refactor
+
+Lyndon:
+- going thru Billy's PR
+
+
 # February 22, 2021
 ## February sprint recap
 
