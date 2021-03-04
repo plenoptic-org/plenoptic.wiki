@@ -1,3 +1,20 @@
+# March 4, 2021
+## Weekly meeting
+
+Pierre:
+- Working on PR
+
+Billy:
+- PR merged!
+
+Lyndon:
+- No update.
+
+Other notes:
+- Pyrtools animshow debugging and fixes.
+- Possibly remove ffmpeg from github actions?
+- Xinyuan would like to start working with plenoptic.
+
 # Feb 25, 2021
 ## Weekly meeting
 
