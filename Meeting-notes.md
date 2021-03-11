@@ -1,3 +1,32 @@
+# March 11, 2021
+## Weekly Meeting
+
+General:
+- Sprint next week
+- Added Teddy and Jerry to the organization
+
+Billy:
+- Hoping to chop out code next sprint
+- Removing pooling window-related code
+    - move to standalone repo in lcv
+    - synthesis args and kwargs will be pared
+
+Lyndon: 
+- New PR for Binder notebooks
+
+Nikhil:
+- Tests for band interpolation not worth effort
+- Few more tests needed for steerpyr
+- Will push before sprint
+
+Kate: 
+- No major update
+- Would like PR reviewed during sprint
+
+Teddy:
+- Willing to contribute to geodesic or steerpyr tutorial
+
+
 # March 4, 2021
 ## Weekly meeting
 
