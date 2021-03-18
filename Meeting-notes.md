@@ -1,3 +1,41 @@
+# March 18, 2021
+## March sprint Day 1
+
+General: 
+- 5:30PM evening meeting
+- Tomorrow morning meeting @ 10AM
+- ffmpeg isuse might be resolved with new automated workflow recommended by billy
+- Setup.md and link from readme
+
+Kate: 
+- Waiting for complexsteerpyr
+- Getting PS to work with other synthesis methods
+
+Billy:
+- Made PR yesterday removing lots of code
+- Testing quality of life improvements
+- Fixing imshow 
+
+Pierre:
+- working on geodesic branch integrating PR comments
+
+Nikhil:
+- Complex SteerPyr
+- Will push early version so Kate can use
+
+Lyndon:
+- working on frontend model
+- models
+
+Teddy:
+- Steerpyr tutorial
+- work thru user-facing readme.md and setup.md
+
+Xinyuan:
+- made first PR this week
+- start working on GPU-enabling tests
+
+
 # March 11, 2021
 ## Weekly Meeting
 
