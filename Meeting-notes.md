@@ -11,6 +11,29 @@ Billy:
 Nikhil:
 - Pushed ComplexSteerPyr
 
+Pierre:
+- changed data tree structure
+- minor pushes to geodesic branch
+- Began improving image loading (same image loaded many times) in testing (Billy may finish this)
+
+Jerry:
+- Worked on tests that break w/ GPU, specifically test_eigendistortion and test_metamers
+- changed test_plenoptic so tests run on GPU if available
+
+Kate:
+- Working on poolin PR and portilla-simoncelli tonight
+
+Teddy:
+- initial push to steer pyr demo (needs to be deleted and redone because data was pushed)
+- going to add a synthesis example to show grads can be pushed through pyramid
+- question about using torch lightning. I.e. do training scripts need to be an isolated unit as opposed to contained w/ in the notebook
+
+Lyndon: 
+- Worked on binder PR
+- Working on models branch
+- Discussion about how to normalize DoG filters
+
+
 
 ## March sprint Day 1 AM
 
