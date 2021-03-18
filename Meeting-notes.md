@@ -1,5 +1,18 @@
 # March 18, 2021
-## March sprint Day 1
+
+## March sprint Day 1 PM
+
+
+Billy:
+- Tests now only trigger in PRs
+- cached python envs
+- ffmpeg required for notebook tests but not build tests
+
+Nikhil:
+- Pushed ComplexSteerPyr
+
+
+## March sprint Day 1 AM
 
 General: 
 - 5:30PM evening meeting
