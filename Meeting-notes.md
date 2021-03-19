@@ -1,3 +1,30 @@
+# March 19, 2021
+## March sprint Day 2 AM
+Lyndon: 
+- Setting the amplitude of the center to be a greater than surround matches Alex's implementation
+- filter = normalize(1.25*center - surround)
+
+Pierre: 
+- Working through merge conflicts with master
+- Noticed breaking tests due to random weight init in FrontEnd
+
+Kate: 
+- Went through Billy's PR
+- Work with Nikhil's code to 
+
+Nikhil:
+- PyTorch 1.8 branch pushed
+- Fixing breaking tests
+
+Jerry: 
+- Went through Billy's PR
+- Continue to work on GPU-related errors and add GPU tests
+
+Teddy:
+- Pushed 2nd version of steerpyr demo without downloaded data
+- Steerpyr notebook includes eigendistortions 
+
+
 # March 18, 2021
 
 ## March sprint Day 1 PM
