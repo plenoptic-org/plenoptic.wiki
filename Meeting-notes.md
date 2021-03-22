@@ -2,7 +2,7 @@
 ## March Sprint recap
 
 General: 
-- Next sprint: 
+- Next sprint: April 22-23
 
 Kate: 
 - Pulled steerpyr into branch
