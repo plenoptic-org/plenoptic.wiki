@@ -1,3 +1,44 @@
+# March 22, 2021
+## March Sprint recap
+
+General: 
+- Next sprint: 
+
+Kate: 
+- Pulled steerpyr into branch
+- looked over some PRs
+
+Billy: 
+- addressed comments in remove_pooling PR
+- MAD tests dropped down to 7 (SEVEN) minutes down from 4+ hours!
+- Build test no longer uses ffmpeg; notebook tests do
+
+Pierre:
+- Working on 1.8 changes
+- models:
+    - spectral model
+    - x-spectral model
+    - another version of texture model 
+    - potential descendents of texture ideas
+
+Nikhil:
+- Fixed broken tests
+- PR ready for review; will pull from master
+
+Xinyuan:
+- Working on GPU tests
+- Will wait for test PR to be merged
+
+Teddy:
+- Complex convs not supported by pytorch yet
+- artifacts in learning filters
+
+Lyndon: 
+- Eigendist small fix
+- modle_update PR ready for review
+
+
+
 # March 19, 2021
 ## March sprint Day 2 AM
 Lyndon: 
