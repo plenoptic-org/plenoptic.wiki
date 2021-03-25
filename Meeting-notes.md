@@ -1,3 +1,25 @@
+# March 25
+## Weekly meeting
+
+Billy: 
+- PRs w/ code removal and test fixes merged
+- Spent time working on code in complex_pyramid branch
+- Reviewing Jerry's PR
+
+Jerry:
+- Addressing Billy's PR comments
+
+Teddy: 
+- Reviewed Lyndon's PR
+- Stabilize notebook and turn into PR soon
+
+Pierre: 
+- Merging from master to PR & resolving tests 
+
+Lyndon: 
+- GPU routines set up by Dylan @ SCC
+- Model and eigendist index PR ready for review/merge
+
 # March 22, 2021
 ## March Sprint recap
 
