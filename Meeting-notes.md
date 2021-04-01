@@ -1,3 +1,30 @@
+# April 1
+## Weekly meeting
+
+Pierre:
+- Fixing geodesic bugs
+- Implementing optimization but running into broken grad
+
+Billy: 
+- Looked at Jerry's PR
+- Pyrshow implementation
+
+Nikhil:
+- PR for complex pyr
+- styllistic changes left
+- Broken test due to atan2 but can switch to angle; used in nspd metric
+
+Jerry:
+- Merged gpu tests into master
+- test_mad.py runs fine alone, but entire suite for some reason fails
+
+Teddy:
+- PR opened for steerpyr demo
+- will need to re-merge nikhil's branch 
+- amalgamate existing steerpyr notebook 
+- thinking about vgg16 geodesic 
+
+
 # March 25
 ## Weekly meeting
 
