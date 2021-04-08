@@ -1,3 +1,24 @@
+# April 8
+## Weekly Meeting
+
+Jerry: 
+- no update
+
+Billy: 
+- Looked at Lyndon's PR and merged
+
+Kate: 
+- Pulling in steerpyr and resolving conflicts 
+
+Pierre: 
+- Resolved conflicts with master branch
+- Spoke with Teddy who will use it soon
+- ipynb needs finishing
+
+Lyndon: 
+- Fixing models tests
+- should move canonical_computations/signal.py code to tools/conv.py
+
 # April 1
 ## Weekly meeting
 
