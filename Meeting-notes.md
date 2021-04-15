@@ -1,3 +1,32 @@
+# April 15
+## Weekly meeting
+Sprint next week
+
+Jerry: 
+- Pushed prelim MS-SSIM
+- Need tests still
+
+Kate: 
+- Pulled complex pyr and tests now pass!
+- dtype bug in metamer
+- plan for sprint is to make ipynb for PS model;
+- also ipynb for matching PS model w/ matlab 
+
+Teddy: 
+- recreating ipynb figures from geodesic paper
+- max pool vs L2 pooling doesnt show same effects as paper
+
+Pierre: 
+- added patches to geodesic to speed it up 
+- working on back-end currently
+- expanding and fixing broken tests
+- conditional geodesic not complete yet
+
+Lyndon:
+- working on frontend models to re-speed up tests and computations
+- parallelizing convolutions
+- fixing broken tests
+
 # April 8
 ## Weekly Meeting
 
