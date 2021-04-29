@@ -1,3 +1,40 @@
+# April 29
+## Sprint recap
+
+General:
+- CI checks are not running reliably
+
+Billy:
+- reproduce MAD competition results
+
+Nikhil:
+- addressed complex steerpyr PR comments
+- added more tests
+    - not-downsampled version should have same energy in bands as downsampled version
+    - works for complex but not real
+
+Lyndon:
+- no update
+- need to fix eigendist tests and model update
+
+Teddy:
+- issues w/ geodesic fig reproducing 
+    - difficulty showing differences btwn max vs L2 pooling 
+
+Kate:
+- Changing draft to formal PR once complex steerpyr is merged to master
+- Plan to work on abstract class 
+
+Jerry:
+- MSSIM merged
+- Working on Laplacian pyramid and downsampling/padding
+
+Pierre:
+- Geodesics: added summary to PR
+- Works on GPU
+- PR ready for review
+
+
 # April 15
 ## Weekly meeting
 Sprint next week
