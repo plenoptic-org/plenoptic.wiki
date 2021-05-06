@@ -1,3 +1,26 @@
+# May 6
+## Weekly meeting
+
+General: 
+- Tests still stalled
+- Try pushing again to see if it works now
+
+Pierre:
+- Working on conditional geodesic optimization
+
+Lyndon:
+- No update
+
+Billy:
+- Fixed caching issue w/ CI
+
+Teddy:
+- Still trying to reproduce L2 vs max pooling geodesic results
+
+Jerry:
+- laplacian pyramid and nlpd
+
+
 # April 29
 ## Sprint recap
 
