@@ -1,3 +1,31 @@
+# May 13
+## Weekly meeting
+
+Billy:
+- Went through Pierre's PR
+
+Lyndon:
+- no update
+
+Xinyuan:
+- Perceptual metric PR (nlpd and laplacian pyramid)
+
+Pierre:
+- helped w/ perceptual branch
+- implementing Billy's PR comments on geodesic PR
+- implementing undercomplete conditional geodesic optimization
+
+Teddy:
+- Working with new conditional geodesic optimization but still not getting any obvious reproduction of original results yet
+
+Nikhil:
+- commenting code of pyramid
+- not-downsampled pyramid still not have same energy as downsampled in bands when using real pyramid but not complex
+
+Kate:
+- No major update w/ 
+- Prep for superclass overhaul
+
 # May 6
 ## Weekly meeting
 
