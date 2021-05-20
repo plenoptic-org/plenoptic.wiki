@@ -1,3 +1,20 @@
+# May 20
+## Weekly meeting
+
+Billy, Pierre, Lyndon, Teddy:
+- no update
+
+Jerry:
+- addressed PR comments for NLPD
+
+Nikhil:
+- will push complex steerpyr soon and fixed test
+
+Kate:
+- went through synthesis class and methods
+- will meet w/ billy to discuss planning out plotting and the synthesis super class
+
+
 # May 13
 ## Weekly meeting
 
