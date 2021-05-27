@@ -1,3 +1,34 @@
+# May 27
+## May Sprint
+
+Pierre: 
+- Merged Geodesics branch!
+- working on factorized pyramid
+- normalized steerable pyramid distance
+
+Jerry:
+- Work on NSPD
+
+Nikhil:
+- Made push to pyramid, fixed energy test issues
+- notebook issue
+
+Lyndon:
+- Optimizing models
+- Fix eigendistortion tests
+
+Billy:
+- tests 
+- synthesis superclass
+
+Teddy:
+- Reproducing geodesic figure
+- merge new complpex steerpyr and finish steerable pyramid demo
+
+Kate:
+- synthesis superclass
+- tests in portilla branch
+
 # May 20
 ## Weekly meeting
 
