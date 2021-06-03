@@ -1,3 +1,25 @@
+# June 3
+## Weekly meeting and sprint recap
+
+Lyndon:
+- worked on model branch and fixed eigendistortion tests + efficiency
+
+Teddy:
+- Steerpyr demo notebook
+- geodesic notebook
+- still no dice w/ reproducing L2 results
+
+Nikhil:
+- broken tests possibly due to image rgb2gray but unsure
+- Looked at Lyndon's PR
+
+Jerry:
+- Working on NSPD fitting regression  
+
+Pierre:
+- Working on polar steerable pyramid
+- nonlinear invertible
+
 # May 27
 ## May Sprint
 
