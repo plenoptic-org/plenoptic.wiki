@@ -1,3 +1,20 @@
+# June 10
+# Weekly meeting
+
+No updates
+Lyndon, Billy, Teddy: 
+- no update
+
+Pierre: 
+- Just pushed some fixes on autocorr functions
+
+Jerry:
+- NSPD
+- trained the regression problem
+
+Nikhil:
+- Merged master + push for final review
+
 # June 3
 ## Weekly meeting and sprint recap
 
