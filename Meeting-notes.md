@@ -1,5 +1,18 @@
+# July 9
+## Sprint day 2
+
+Billy:
+- Superclass, refactoring metamer
+
+Jerry:
+- Adjusted NSPD and improved 
+- Will try superrvised learning on human perceptual data
+
+Nikhil:
+- pushed to complex pyramid
+
 # June 10
-# Weekly meeting
+## Weekly meeting
 
 No updates
 Lyndon, Billy, Teddy: 
