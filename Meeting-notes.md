@@ -1,3 +1,11 @@
+# Aug 2
+## Sprint recap
+Things absolutely required for JOSS:
+- Tutorials (geodesics, steerable)
+- Almost done synthesis refactor
+- refer to project board for details
+
+
 # July 9
 ## Sprint day 2
 
