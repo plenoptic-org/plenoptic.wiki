@@ -1,3 +1,25 @@
+# Nov 4
+## November Sprint
+
+Billy:
+- will be using some parts of plenoptic in dissertation
+- MAD competition only works for metrics now
+
+Kate:
+- PS scale param doesn't change anything
+- go through PR
+
+Nikhil:
+- Synthesis PR
+- picking stuff from kanban to see what else is needed
+
+Lyndon:
+- GPU tests
+- upgrade to pytorch 1.10?
+
+Xinyuan:
+- Perceptual metrics tutorial
+
 # Aug 2
 ## Sprint recap
 Things absolutely required for JOSS:
